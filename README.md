@@ -64,7 +64,7 @@ Set `HEDERA_NETWORK=mainnet` in `.env`, use a mainnet account + key. **Real HBAR
 This repo is a direct fork of [hedera-agent-quickstart](https://github.com/jacobjohnson2-cmyk/hedera-agent-quickstart) with two swaps:
 
 1. `@ai-sdk/openai` → `@ai-sdk/anthropic`
-2. `openai('gpt-4o-mini')` → `anthropic('claude-sonnet-4-5')`
+2. `openai('gpt-4o-mini')` → `anthropic('claude-sonnet-4-6')`
 
 That's it. The Hedera Agent Kit is model-agnostic — point it at any LLM the Vercel AI SDK supports.
 

@@ -156,7 +156,7 @@ async function bootstrap() {
   });
 
   const model = wrapLanguageModel({
-    model: anthropic('claude-sonnet-4-5'),
+    model: anthropic('claude-sonnet-4-6'),
     middleware: hederaAgentToolkit.middleware(),
   });
 
